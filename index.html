@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lipisha Chawla | Home</title>
+    <!-- Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#8083ff",
+                        "secondary-fixed-dim": "#ced1ff",
+                        "on-secondary-fixed-variant": "#414ec4",
+                        "tertiary-container": "#e0c3fc",
+                        "surface-dim": "#dbd8e4",
+                        "inverse-on-surface": "#9e9ca2",
+                        "on-tertiary-container": "#523b6b",
+                        "on-surface-variant": "#5f5e68",
+                        "on-background": "#32323b",
+                        "on-primary": "#fbf7ff",
+                        "on-secondary-fixed": "#202da7",
+                        "on-error-container": "#6e0523",
+                        "error-container": "#f97386",
+                        "tertiary-fixed": "#e0c3fc",
+                        "on-tertiary-fixed": "#3e2856",
+                        "inverse-surface": "#0e0e12",
+                        "on-tertiary": "#fff6ff",
+                        "on-primary-fixed": "#ffffff",
+                        "secondary-dim": "#3845bb",
+                        "surface-container-low": "#f6f2fb",
+                        "on-surface": "#32323b",
+                        "surface-container": "#f0ecf6",
+                        "error-dim": "#6b0221",
+                        "secondary": "#4552c7",
+                        "primary-fixed-dim": "#5557e7",
+                        "surface-container-high": "#eae7f1",
+                        "outline-variant": "#b3b0bc",
+                        "on-tertiary-fixed-variant": "#5c4575",
+                        "secondary-fixed": "#dfe0ff",
+                        "primary": "#494adb",
+                        "surface-variant": "#e4e1ed",
+                        "surface-container-highest": "#e4e1ed",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#6d5586",
+                        "on-error": "#fff7f7",
+                        "surface-tint": "#494adb",
+                        "surface": "#fcf8fe",
+                        "primary-container": "#6265f5",
+                        "on-primary-container": "#000000",
+                        "tertiary-dim": "#604979",
+                        "tertiary-fixed-dim": "#d2b6ee",
+                        "error": "#a8364b",
+                        "background": "#fcf8fe",
+                        "surface-bright": "#fcf8fe",
+                        "on-secondary-container": "#3643b9",
+                        "on-primary-fixed-variant": "#eceaff",
+                        "on-secondary": "#fbf8ff",
+                        "secondary-container": "#dfe0ff",
+                        "primary-dim": "#3c3ccf",
+                        "outline": "#7b7984",
+                        "primary-fixed": "#6265f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+
+        .tonal-transitions {
+            transition: background-color 0.4s ease-in-out;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcf8fe;
+            color: #32323b;
+            overflow-x: hidden;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background">
+    <!-- TopAppBar -->
+    <nav
+        class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(50,50,59,0.06)] flex justify-between items-center px-8 py-4 z-50 tonal-transitions">
+        <a href="index.html" class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[#494adb] dark:text-[#6265f5] text-2xl">terminal</span>
+            <span class="text-2xl font-bold font-manrope text-[#494adb] dark:text-[#6265f5] tracking-tight">Lipisha
+                Chawla</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+            <a class="text-[#494adb] dark:text-[#6265f5] font-bold border-b-2 border-[#494adb] font-manrope tracking-tight hover:scale-105 transition-all duration-300"
+                href="index.html">Home</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium font-manrope tracking-tight hover:scale-105 hover:text-[#494adb] transition-all duration-300"
+                href="index1.html">About</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium font-manrope tracking-tight hover:scale-105 hover:text-[#494adb] transition-all duration-300"
+                href="index2.html">Stack</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium font-manrope tracking-tight hover:scale-105 hover:text-[#494adb] transition-all duration-300"
+                href="index3.html">Achievements</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium font-manrope tracking-tight hover:scale-105 hover:text-[#494adb] transition-all duration-300"
+                href="#resume">Resume</a>
+            <a class="bg-[#494adb] text-on-primary px-6 py-2 rounded-full font-semibold hover:scale-105 transition-transform cubic-bezier(0.34,1.56,0.64,1)"
+                href="index4.html#contact">Contact</a>
+        </div>
+        <button class="md:hidden text-[#494adb]">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-24 pb-12 px-6 lg:px-24">
+            <!-- Background Glow -->
+            <div
+                class="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-br from-primary/10 to-tertiary-container/20 rounded-full blur-[120px] -z-10">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-secondary-container/20 to-primary/5 rounded-full blur-[100px] -z-10">
+            </div>
+            <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <p class="text-primary font-bold tracking-[0.2em] text-sm uppercase mb-4">Portfolio</p>
+                        <h1
+                            class="text-6xl md:text-8xl font-extrabold font-headline text-on-background tracking-tighter leading-[0.95]">
+                            Lipisha <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Chawla</span>
+                        </h1>
+                    </div>
+                    <div class="space-y-4 max-w-xl">
+                        <p class="text-xl md:text-2xl font-medium text-on-surface-variant font-body">
+                            B.Tech CSE (AI &amp; ML) Student | Aspiring Tech Enthusiast
+                        </p>
+                        <p class="text-lg text-on-surface-variant/80 font-body leading-relaxed">
+                            I am a passionate and curious student exploring the fields of Artificial Intelligence and
+                            Machine Learning. I enjoy learning new technologies and actively participating in events and
+                            creative activities.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="index4.html"
+                            class="px-8 py-4 bg-gradient-to-r from-primary to-primary-fixed-dim text-white rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform cubic-bezier(0.34,1.56,0.64,1) inline-flex items-center gap-2">
+                            <span class="material-symbols-outlined text-xl">work</span>
+                            View Projects
+                        </a>
+                        <a href="#resume"
+                            class="px-8 py-4 bg-surface-container-high text-on-surface rounded-full font-bold hover:scale-105 transition-transform cubic-bezier(0.34,1.56,0.64,1) inline-flex items-center gap-2">
+                            <span class="material-symbols-outlined text-xl">description</span>
+                            View Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                    <div
+                        class="relative z-10 w-full aspect-square rounded-[3rem] overflow-hidden bg-gradient-to-br from-primary/5 to-tertiary-container/10 shadow-2xl">
+                        <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                            alt="Lipisha Chawla - AI & ML Student"
+                            src="lipisha.jpeg" />
+                    </div>
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div
+                        class="absolute -bottom-6 -right-6 w-32 h-32 bg-tertiary-container rounded-2xl -z-10 rotate-12">
+                    </div>
+                    <div class="absolute -top-6 -left-6 w-24 h-24 border-4 border-primary/20 rounded-full -z-10"></div>
+                </div>
+            </div>
+        </section>
+        <!-- Focus Areas (Bento Grid) -->
+        <section class="py-24 px-6 lg:px-24 bg-surface-container-low tonal-transitions">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                    <div class="max-w-xl">
+                        <h2 class="text-4xl md:text-5xl font-bold font-headline mb-4">Core Focus &amp; Exploration</h2>
+                        <p class="text-on-surface-variant text-lg">Synthesizing engineering logic with innovative
+                            discovery.</p>
+                    </div>
+                    <div class="h-[1px] flex-grow bg-outline-variant/20 mx-8 hidden md:block mb-6"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- AI Card -->
+                    <div
+                        class="md:col-span-2 bg-surface-container-lowest p-10 rounded-3xl shadow-[0px_20px_40px_rgba(50,50,59,0.06)] hover:scale-[1.02] transition-all duration-400 group">
+                        <div class="flex justify-between items-start mb-12">
+                            <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+                            </div>
+                            <span class="text-on-surface-variant/40 font-mono text-xl">01</span>
+                        </div>
+                        <h3 class="text-3xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">
+                            Artificial Intelligence</h3>
+                        <p class="text-on-surface-variant text-lg mb-8 leading-relaxed">
+                            Deep diving into neural networks, natural language processing, and the ethical
+                            implementation of autonomous systems.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-4 py-1.5 bg-tertiary-container text-on-tertiary-container rounded-md text-sm font-medium">Neural
+                                Nets</span>
+                            <span
+                                class="px-4 py-1.5 bg-tertiary-container text-on-tertiary-container rounded-md text-sm font-medium">NLP</span>
+                            <span
+                                class="px-4 py-1.5 bg-tertiary-container text-on-tertiary-container rounded-md text-sm font-medium">Ethics</span>
+                        </div>
+                    </div>
+                    <!-- ML Card -->
+                    <div
+                        class="bg-surface-container-lowest p-10 rounded-3xl shadow-[0px_20px_40px_rgba(50,50,59,0.06)] hover:scale-[1.02] transition-all duration-400 group">
+                        <div class="flex justify-between items-start mb-12">
+                            <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center">
+                                <span class="material-symbols-outlined text-secondary text-3xl">analytics</span>
+                            </div>
+                            <span class="text-on-surface-variant/40 font-mono text-xl">02</span>
+                        </div>
+                        <h3 class="text-3xl font-bold font-headline mb-4 group-hover:text-secondary transition-colors">
+                            Machine Learning</h3>
+                        <p class="text-on-surface-variant leading-relaxed">
+                            Building predictive models and analyzing data patterns to solve complex real-world problems.
+                        </p>
+                    </div>
+                    <!-- Tech Events -->
+                    <div
+                        class="bg-surface-container-lowest p-10 rounded-3xl shadow-[0px_20px_40px_rgba(50,50,59,0.06)] hover:scale-[1.02] transition-all duration-400 group">
+                        <div class="flex justify-between items-start mb-12">
+                            <div class="w-16 h-16 bg-tertiary/10 rounded-2xl flex items-center justify-center">
+                                <span class="material-symbols-outlined text-tertiary text-3xl">hub</span>
+                            </div>
+                            <span class="text-on-surface-variant/40 font-mono text-xl">03</span>
+                        </div>
+                        <h3 class="text-2xl font-bold font-headline mb-4">Tech Events</h3>
+                        <p class="text-on-surface-variant">Active participation in hackathons and developer conferences
+                            across the globe.</p>
+                    </div>
+                    <!-- Creative Activities -->
+                    <div
+                        class="md:col-span-2 bg-gradient-to-br from-primary to-primary-container p-10 rounded-3xl text-white shadow-[0px_20px_40px_rgba(50,50,59,0.06)] hover:scale-[1.02] transition-all duration-400">
+                        <div class="grid md:grid-cols-2 gap-8 items-center h-full">
+                            <div>
+                                <h3 class="text-3xl font-bold font-headline mb-4">Creative Mindset</h3>
+                                <p class="text-white/80 text-lg leading-relaxed mb-6">
+                                    Beyond the screen, I find inspiration in creative arts that fuel my problem-solving
+                                    approach in tech.
+                                </p>
+                                <button onclick="window.location.href='index2.html'"
+                                    class="bg-white/20 backdrop-blur-md px-6 py-3 rounded-full font-bold hover:bg-white/30 transition-colors">
+                                    Explore Stack
+                                </button>
+                            </div>
+                            <div class="rounded-2xl overflow-hidden shadow-xl rotate-3">
+                                <img class="w-full h-48 object-cover"
+                                    data-alt="abstract artistic canvas with flowing vibrant paint in shades of violet and cyan, creative inspiration"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCULiXMLh__7Jx6DYd8241PYzi5a1sgIvdsWO3SeDYfGN4rcr2OtWy2vWgEsFzI_OBJDPMYfawFbWxDvKabhKNuM3f4-huyAOKkrwLieibrKGTwn4qgX3RG3-uxScPaR3H0cwBPLfFx7yYtFH5YYmUvJpezxFhOz79uw-HA39haCPvRpTGtRQWnuCYN-C7ch7-dMIEPIc31HggelEVvK0jhoqPyXGz-V109kvQtCiEX1i3IKHctwl5bDxq9vo3IJqYjbqrG1STWUvc" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Resume Section -->
+        <section id="resume" class="py-24 px-6 lg:px-24">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative bg-gradient-to-br from-surface-container-lowest to-surface-container-low rounded-[3rem] p-10 md:p-16 shadow-[0px_20px_40px_rgba(50,50,59,0.06)] overflow-hidden">
+                    <!-- Decorative glows -->
+                    <div class="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-tertiary-container/30 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="relative z-10 flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                        <!-- Icon block -->
+                        <div class="flex-shrink-0 w-24 h-24 rounded-3xl bg-primary/10 flex items-center justify-center shadow-inner">
+                            <span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings:'FILL' 1">description</span>
+                        </div>
+                        <!-- Text -->
+                        <div class="flex-1 text-center md:text-left">
+                            <p class="text-primary font-bold tracking-[0.2em] text-xs uppercase mb-2">Career Document</p>
+                            <h2 class="text-3xl md:text-4xl font-extrabold font-headline text-on-background mb-3">My Resume</h2>
+                            <p class="text-on-surface-variant text-lg max-w-lg leading-relaxed">
+                                A snapshot of my academic background, technical skills, and achievements — ready for your review.
+                            </p>
+                        </div>
+                        <!-- Buttons -->
+                        <div class="flex-shrink-0 flex flex-col sm:flex-row md:flex-col gap-4">
+                            <a href="Resume.pdf" target="_blank" rel="noopener"
+                                class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-gradient-to-r from-primary to-primary-fixed-dim text-white rounded-full font-bold shadow-lg shadow-primary/25 hover:scale-105 hover:shadow-primary/40 transition-all duration-300">
+                                <span class="material-symbols-outlined text-xl">visibility</span>
+                                Preview Resume
+                            </a>
+                            <a href="Resume.pdf" download="Lipisha_Chawla_Resume.pdf"
+                                class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-surface-container-high text-on-surface rounded-full font-bold border border-outline-variant/40 hover:scale-105 hover:bg-surface-container-highest transition-all duration-300">
+                                <span class="material-symbols-outlined text-xl">download</span>
+                                Download Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Achievements Mini-Section -->
+        <section class="py-24 px-6 lg:px-24">
+            <div class="max-w-7xl mx-auto">
+                <div
+                    class="bg-surface-container-lowest rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 shadow-[0px_20px_40px_rgba(50,50,59,0.06)]">
+                    <div class="flex-shrink-0 grid grid-cols-2 gap-4">
+                        <div
+                            class="w-32 h-32 bg-primary-container/20 rounded-2xl flex flex-col items-center justify-center p-4">
+                            <span class="text-3xl font-bold text-primary">15+</span>
+                            <span
+                                class="text-xs text-on-surface-variant font-medium text-center uppercase tracking-wider">Projects</span>
+                        </div>
+                        <div
+                            class="w-32 h-32 bg-tertiary-container/20 rounded-2xl flex flex-col items-center justify-center p-4">
+                            <span class="text-3xl font-bold text-tertiary">5+</span>
+                            <span
+                                class="text-xs text-on-surface-variant font-medium text-center uppercase tracking-wider">Awards</span>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <h2 class="text-4xl font-bold font-headline">Driven by Excellence</h2>
+                        <p class="text-on-surface-variant text-lg">My journey is defined by a constant pursuit of
+                            knowledge and meaningful contributions to the tech community. From academic excellence to
+                            open-source involvement.</p>
+                        <a class="inline-flex items-center gap-2 text-primary font-bold group" href="index3.html">
+                            Explore Achievements
+                            <span
+                                class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-12 mt-20 bg-[#f6f2fb] dark:bg-slate-950 flex flex-col md:flex-row justify-between items-center px-12 max-w-7xl mx-auto tonal-shift-no-border">
+        <div class="mb-8 md:mb-0">
+            <span class="font-manrope font-semibold text-[#32323b] text-lg block mb-2">Lipisha Chawla</span>
+            <p class="font-inter text-sm text-[#5f5e68]">© 2024 Lipisha Chawla • Synthesized Studio</p>
+        </div>
+        <div class="flex gap-10">
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium hover:text-[#494adb] dark:hover:text-[#6265f5] transition-colors"
+                href="#">LinkedIn</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium hover:text-[#494adb] dark:hover:text-[#6265f5] transition-colors"
+                href="#">GitHub</a>
+            <a class="text-[#5f5e68] dark:text-slate-400 font-medium hover:text-[#494adb] dark:hover:text-[#6265f5] transition-colors"
+                href="#">Twitter</a>
+        </div>
+    </footer>
+</body>
+
+</html>

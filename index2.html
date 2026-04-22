@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lipisha Chawla | My Tech Stack</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#494adb",
+                        "primary-container": "#6265f5",
+                        "primary-fixed": "#6265f5",
+                        "primary-fixed-dim": "#5557e7",
+                        "primary-dim": "#3c3ccf",
+                        "on-primary": "#fbf7ff",
+                        "on-primary-fixed": "#ffffff",
+                        "on-primary-fixed-variant": "#eceaff",
+                        "secondary": "#4552c7",
+                        "secondary-container": "#dfe0ff",
+                        "secondary-fixed": "#dfe0ff",
+                        "secondary-fixed-dim": "#ced1ff",
+                        "secondary-dim": "#3845bb",
+                        "on-secondary": "#fbf8ff",
+                        "on-secondary-container": "#3643b9",
+                        "on-secondary-fixed": "#202da7",
+                        "on-secondary-fixed-variant": "#414ec4",
+                        "tertiary": "#6d5586",
+                        "tertiary-container": "#e0c3fc",
+                        "tertiary-fixed": "#e0c3fc",
+                        "tertiary-fixed-dim": "#d2b6ee",
+                        "tertiary-dim": "#604979",
+                        "on-tertiary": "#fff6ff",
+                        "on-tertiary-container": "#523b6b",
+                        "on-tertiary-fixed": "#3e2856",
+                        "on-tertiary-fixed-variant": "#5c4575",
+                        "surface": "#fcf8fe",
+                        "surface-dim": "#dbd8e4",
+                        "surface-bright": "#fcf8fe",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f6f2fb",
+                        "surface-container": "#f0ecf6",
+                        "surface-container-high": "#eae7f1",
+                        "surface-container-highest": "#e4e1ed",
+                        "surface-variant": "#e4e1ed",
+                        "surface-tint": "#494adb",
+                        "on-surface": "#32323b",
+                        "on-surface-variant": "#5f5e68",
+                        "on-background": "#32323b",
+                        "background": "#fcf8fe",
+                        "outline": "#7b7984",
+                        "outline-variant": "#b3b0bc",
+                        "inverse-primary": "#8083ff",
+                        "inverse-surface": "#0e0e12",
+                        "inverse-on-surface": "#9e9ca2",
+                        "error": "#a8364b",
+                        "error-container": "#f97386",
+                        "on-error": "#fff7f7",
+                        "on-error-container": "#6e0523",
+                        "error-dim": "#6b0221",
+                    },
+                    borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+                    fontFamily: { headline: ["Manrope"], body: ["Inter"], label: ["Inter"] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { background: rgba(255,255,255,0.7); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        body { min-height: max(884px, 100dvh); font-family: 'Inter', sans-serif; background-color: #fcf8fe; color: #32323b; overflow-x: hidden; }
+
+        /* Glow effect */
+        .glow-primary { box-shadow: 0 0 20px rgba(73, 74, 219, 0.35), 0 0 40px rgba(73, 74, 219, 0.15); }
+        .glow-secondary { box-shadow: 0 0 20px rgba(69, 82, 199, 0.3), 0 0 40px rgba(69, 82, 199, 0.12); }
+        .glow-tertiary { box-shadow: 0 0 20px rgba(109, 85, 134, 0.3), 0 0 40px rgba(109, 85, 134, 0.12); }
+
+        /* Scroll reveal */
+        .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* Card hover glow */
+        .tech-card:hover { transform: translateY(-4px) scale(1.02); }
+        .tech-card { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.3s ease; }
+
+        /* Category badge */
+        .category-badge { background: linear-gradient(135deg, rgba(73,74,219,0.12), rgba(98,101,245,0.08)); border: 1px solid rgba(73,74,219,0.2); }
+
+        /* Section gradient bg */
+        .stack-section-bg { background: linear-gradient(135deg, #fcf8fe 0%, #f0ecf6 50%, #fcf8fe 100%); }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+
+    <!-- Navbar -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl rounded-full glass-effect z-50 flex justify-between items-center px-8 py-4 shadow-[0px_20px_40px_rgba(50,50,59,0.06)]">
+        <a href="index.html" class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[#494adb] text-2xl">terminal</span>
+            <span class="text-2xl font-bold font-headline text-[#494adb] tracking-tight">Lipisha Chawla</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+            <a class="text-[#5f5e68] font-medium hover:scale-105 hover:text-[#494adb] transition-all duration-300" href="index.html">Home</a>
+            <a class="text-[#5f5e68] font-medium hover:scale-105 hover:text-[#494adb] transition-all duration-300" href="index1.html">About</a>
+            <a class="text-[#494adb] font-bold border-b-2 border-[#494adb] hover:scale-105 transition-all duration-300" href="index2.html">Stack</a>
+            <a class="text-[#5f5e68] font-medium hover:scale-105 hover:text-[#494adb] transition-all duration-300" href="index3.html">Achievements</a>
+            <a class="text-[#5f5e68] font-medium hover:scale-105 hover:text-[#494adb] transition-all duration-300" href="index.html#resume">Resume</a>
+        </div>
+        <a href="index4.html#contact" class="bg-[#494adb] text-white px-6 py-2 rounded-full font-semibold hover:scale-105 transition-transform">Contact</a>
+    </nav>
+
+    <main class="pt-32 pb-20">
+
+        <!-- Hero -->
+        <section class="px-6 max-w-7xl mx-auto mb-20 reveal">
+            <div class="text-center max-w-3xl mx-auto">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full category-badge text-[#494adb] text-sm font-semibold tracking-wide uppercase mb-6">
+                    <span class="material-symbols-outlined text-base">code</span>
+                    Tools &amp; Technologies
+                </div>
+                <h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-on-background leading-[1.05] mb-6">
+                    My Tech <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#494adb] to-[#6d5586]">Stack</span>
+                </h1>
+                <p class="text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-2xl mx-auto">
+                    A curated collection of languages, tools, and frameworks I work with — from AI-driven development to visual design.
+                </p>
+            </div>
+            <!-- Ambient glow blobs -->
+            <div class="absolute top-32 left-0 w-[500px] h-[500px] bg-gradient-to-br from-primary/8 to-tertiary-container/15 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+            <div class="absolute top-48 right-0 w-[400px] h-[400px] bg-gradient-to-tl from-secondary-container/15 to-primary/5 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+        </section>
+
+        <!-- ── PROGRAMMING LANGUAGES ── -->
+        <section class="stack-section-bg py-16 px-6 mb-2">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10 reveal">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-xl">terminal</span>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-primary/70">Category 01</span>
+                        <h2 class="font-headline text-2xl font-bold text-on-background">Programming Languages</h2>
+                    </div>
+                    <div class="flex-grow h-px bg-outline-variant/30 ml-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <!-- Python -->
+                    <div class="tech-card glow-primary bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#3776AB] to-[#FFD43B] flex items-center justify-center shadow-md">
+                                <span class="text-white font-bold text-lg">Py</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">Python</h3>
+                                <span class="text-xs text-on-surface-variant">Primary Language</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">AI/ML scripting, data analysis, automation, and backend logic.</p>
+                    </div>
+
+                    <!-- AI/ML -->
+                    <div class="tech-card glow-secondary bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#FF6B6B] to-[#FF8E53] flex items-center justify-center shadow-md">
+                                <span class="material-symbols-outlined text-white text-xl">psychology</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">AI / ML</h3>
+                                <span class="text-xs text-on-surface-variant">Core Focus</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Neural networks, NLP, model training, and intelligent system design.</p>
+                    </div>
+
+                    <!-- C / C++ -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#00599C] to-[#004482] flex items-center justify-center shadow-md">
+                                <span class="text-white font-bold text-base">C++</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">C / C++</h3>
+                                <span class="text-xs text-on-surface-variant">Systems</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Low-level programming, data structures, algorithms, and performance-critical code.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── WEB DEVELOPMENT ── -->
+        <section class="py-16 px-6 mb-2">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10 reveal">
+                    <div class="w-10 h-10 rounded-xl bg-secondary/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-secondary text-xl">web</span>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-secondary/70">Category 02</span>
+                        <h2 class="font-headline text-2xl font-bold text-on-background">Web Development</h2>
+                    </div>
+                    <div class="flex-grow h-px bg-outline-variant/30 ml-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <!-- HTML -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#E34F26] to-[#F06529] flex items-center justify-center shadow-md">
+                                <span class="text-white font-bold text-sm">HTML</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">HTML</h3>
+                                <span class="text-xs text-on-surface-variant">Markup</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Semantic HTML5, accessibility-aware structure, and modern web standards.</p>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#264DE4] to-[#2965F1] flex items-center justify-center shadow-md">
+                                <span class="text-white font-bold text-sm">CSS</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">CSS</h3>
+                                <span class="text-xs text-on-surface-variant">Styling</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Responsive layouts, animations, glassmorphism, and Tailwind CSS.</p>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#F7DF1E] to-[#F0C000] flex items-center justify-center shadow-md">
+                                <span class="text-[#32323b] font-bold text-sm">JS</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">JavaScript</h3>
+                                <span class="text-xs text-on-surface-variant">Scripting</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">DOM manipulation, event handling, async logic, and interactive UI.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── DESIGN & DOCUMENTATION ── -->
+        <section class="stack-section-bg py-16 px-6 mb-2">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10 reveal">
+                    <div class="w-10 h-10 rounded-xl bg-tertiary/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-tertiary text-xl">palette</span>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-tertiary/70">Category 03</span>
+                        <h2 class="font-headline text-2xl font-bold text-on-background">Design &amp; Documentation</h2>
+                    </div>
+                    <div class="flex-grow h-px bg-outline-variant/30 ml-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- Fusion 360 -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-6 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#FF6900] to-[#FF9500] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">view_in_ar</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Fusion 360</h3>
+                        <span class="text-xs text-on-surface-variant block mb-3">3D Modeling</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">3D design, product modeling, and engineering visualization.</p>
+                    </div>
+
+                    <!-- CAD -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-6 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#0078D4] to-[#005A9E] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">architecture</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">CAD</h3>
+                        <span class="text-xs text-on-surface-variant block mb-3">Technical Drawing</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Technical drafting, precision drawing, and design documentation.</p>
+                    </div>
+
+                    <!-- Canva -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-6 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#00C4CC] to-[#7B2FF7] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">brush</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Canva</h3>
+                        <span class="text-xs text-on-surface-variant block mb-3">Visual Design</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Posters, presentations, social media graphics, and brand visuals.</p>
+                    </div>
+
+                    <!-- MS Office -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-6 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#D83B01] to-[#B7472A] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">description</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Advanced MS Office</h3>
+                        <span class="text-xs text-on-surface-variant block mb-3">Productivity</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Word, Excel, PowerPoint — reports, data sheets, and presentations.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── AI-ASSISTED DEVELOPMENT ── -->
+        <section class="py-16 px-6 mb-2">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10 reveal">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-xl">auto_awesome</span>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-primary/70">Category 04</span>
+                        <h2 class="font-headline text-2xl font-bold text-on-background">AI-Assisted Development</h2>
+                    </div>
+                    <div class="flex-grow h-px bg-outline-variant/30 ml-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- Antigravity -->
+                    <div class="tech-card glow-primary bg-gradient-to-br from-surface-container-lowest to-primary/5 border border-primary/10 rounded-2xl p-6 shadow-[0px_8px_30px_rgba(73,74,219,0.1)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#494adb] to-[#6265f5] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">rocket_launch</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Antigravity</h3>
+                        <span class="text-xs text-primary font-semibold block mb-3">AI Dev Tool</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">AI-powered development assistant for rapid prototyping and code generation.</p>
+                    </div>
+
+                    <!-- Stich -->
+                    <div class="tech-card glow-secondary bg-gradient-to-br from-surface-container-lowest to-secondary/5 border border-secondary/10 rounded-2xl p-6 shadow-[0px_8px_30px_rgba(69,82,199,0.1)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#4552c7] to-[#3845bb] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">hub</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Stich</h3>
+                        <span class="text-xs text-secondary font-semibold block mb-3">AI Dev Tool</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Intelligent workflow automation and AI-assisted project management.</p>
+                    </div>
+
+                    <!-- Kiro -->
+                    <div class="tech-card glow-primary bg-gradient-to-br from-surface-container-lowest to-primary/5 border border-primary/10 rounded-2xl p-6 shadow-[0px_8px_30px_rgba(73,74,219,0.1)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#494adb] to-[#8083ff] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">smart_toy</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Kiro</h3>
+                        <span class="text-xs text-primary font-semibold block mb-3">AI IDE</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">AI-native IDE for spec-driven development and intelligent code assistance.</p>
+                    </div>
+
+                    <!-- Generative AI -->
+                    <div class="tech-card glow-tertiary bg-gradient-to-br from-surface-container-lowest to-tertiary/5 border border-tertiary/10 rounded-2xl p-6 shadow-[0px_8px_30px_rgba(109,85,134,0.1)] reveal">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#6d5586] to-[#604979] flex items-center justify-center shadow-md mb-4">
+                            <span class="material-symbols-outlined text-white text-xl">neurology</span>
+                        </div>
+                        <h3 class="font-bold text-on-surface mb-1">Generative AI</h3>
+                        <span class="text-xs text-tertiary font-semibold block mb-3">LLMs &amp; Prompting</span>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Prompt engineering, LLM integration, and AI-driven content generation.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ── VERSION CONTROL ── -->
+        <section class="stack-section-bg py-16 px-6 mb-2">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10 reveal">
+                    <div class="w-10 h-10 rounded-xl bg-on-surface/8 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-on-surface text-xl">merge_type</span>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-on-surface-variant/70">Category 05</span>
+                        <h2 class="font-headline text-2xl font-bold text-on-background">Version Control</h2>
+                    </div>
+                    <div class="flex-grow h-px bg-outline-variant/30 ml-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl">
+
+                    <!-- Git -->
+                    <!-- Git -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#F05032] to-[#C0392B] flex items-center justify-center shadow-md">
+                                <span class="material-symbols-outlined text-white text-xl">merge_type</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">Git</h3>
+                                <span class="text-xs text-on-surface-variant">Version Control</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Branching, commits, merging, and collaborative workflows.</p>
+                    </div>
+
+                    <!-- GitHub -->
+                    <div class="tech-card bg-surface-container-lowest rounded-2xl p-7 shadow-[0px_8px_30px_rgba(50,50,59,0.07)] reveal">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#24292E] to-[#40464E] flex items-center justify-center shadow-md">
+                                <span class="material-symbols-outlined text-white text-xl">code_blocks</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-on-surface text-lg">GitHub</h3>
+                                <span class="text-xs text-on-surface-variant">Collaboration</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Repositories, pull requests, issues, and open-source contribution.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="px-6 pb-20">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative bg-gradient-to-r from-primary to-primary-container rounded-[2.5rem] p-12 md:p-16 text-center overflow-hidden shadow-2xl reveal">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_30%_50%,white,transparent)]"></div>
+                    <h2 class="relative z-10 font-headline text-3xl md:text-4xl font-bold text-white mb-4">Want to build something together?</h2>
+                    <p class="relative z-10 text-white/80 text-lg mb-8 max-w-xl mx-auto">I'm always open to new projects, collaborations, and opportunities in AI, ML, and web development.</p>
+                    <a href="index4.html#contact" class="relative z-10 inline-block bg-white text-primary px-10 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-xl">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-12 bg-[#f6f2fb]">
+        <div class="flex flex-col md:flex-row justify-between items-center px-12 max-w-7xl mx-auto">
+            <div class="mb-6 md:mb-0">
+                <span class="font-headline font-semibold text-[#32323b] text-lg block mb-1">Lipisha Chawla</span>
+                <p class="text-sm text-[#5f5e68]">© 2024 Lipisha Chawla • Synthesized Studio</p>
+            </div>
+            <div class="flex gap-8">
+                <a class="text-[#5f5e68] font-medium hover:text-[#494adb] transition-colors" href="#">LinkedIn</a>
+                <a class="text-[#5f5e68] font-medium hover:text-[#494adb] transition-colors" href="#">GitHub</a>
+                <a class="text-[#5f5e68] font-medium hover:text-[#494adb] transition-colors" href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll reveal
+        const revealEls = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('visible'), i * 80);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
